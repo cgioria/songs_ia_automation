@@ -1,0 +1,14 @@
+Armame una lista de hasta 40 canciones de soul y rhythm & blues británico de fines de los
+50 y comienzos de los 60 (aprox. 1958-1965) de artistas como Cliff Richard and the Shadows
+(su etapa más R&B), Emile Ford, Georgie Fame, Alexis Korner, Cyril Davies, The Springfields
+o Dusty Springfield en sus primeras grabaciones. Reglas estrictas: (1) el tema debe haber
+sido grabado originalmente por un artista o banda de Gran Bretaña -no versiones de
+originales estadounidenses hechas por artistas de EEUU-; (2) el tema debe haber sido
+publicado originalmente entre 1958 y 1965 -si no podés confirmar el año, NO lo incluyas-;
+(3) tiene que tener influencia audible de soul, gospel o R&B afroamericano (fraseo vocal,
+sección de vientos, groove), no pop tradicional británico de la época ni skiffle; (4) no
+repitas artista más de 3 veces; (5) en `motivo`, indicá el año de lanzamiento y qué elemento
+concreto lo conecta con soul/R&B, no solo "tiene onda soul"; (6) priorizá pertinencia sobre
+cantidad -si no llegás a 40 temas reales que cumplan los criterios, devolvé menos-.
+Devolveme SOLO un array JSON con este formato exacto:
+`[{"title": "...", "artist": "...", "motivo": "..."}]`, sin texto adicional ni markdown.

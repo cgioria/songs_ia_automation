@@ -1,0 +1,5 @@
+[
+  { "title": "Bohemian Rhapsody", "artist": "Queen" },
+  { "title": "Imagine", "artist": "John Lennon" },
+  { "title": "Gasolina", "artist": "Daddy Yankee", "motivo": "campo opcional, se ignora" }
+]

@@ -1,0 +1,14 @@
+{
+  "nombre": "Mi playlist con IA",
+  "url": "https://open.spotify.com/playlist/1V9lEkLj6me77MAnSe1bkA",
+  "fecha": "2026-07-04T14:26:19.067897",
+  "total_canciones": 43,
+  "encontradas": 42,
+  "no_encontradas": [
+    {
+      "title": "Querido FMI",
+      "artist": "Bersuit Vergarabat",
+      "motivo": "Increpa al FMI por la deuda y el ajuste"
+    }
+  ]
+}

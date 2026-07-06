@@ -1,0 +1,13 @@
+# Entorno virtual
+.venv/
+
+# Credenciales y tokens (NO subir)
+.env
+.cache
+
+# Python
+__pycache__/
+*.pyc
+
+# Otros
+.deepeval/

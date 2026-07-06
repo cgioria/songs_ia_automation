@@ -1,0 +1,24 @@
+{
+  "nombre": "peronismo y rebelion",
+  "url": "https://open.spotify.com/playlist/3Aw3db0gvl0YZ7TS54MXgm",
+  "fecha": "2026-07-05T10:11:30.521119",
+  "total_canciones": 103,
+  "encontradas": 100,
+  "no_encontradas": [
+    {
+      "title": "Los muchachos peronistas (Marcha Peronista)",
+      "artist": "Hugo Del Carril",
+      "motivo": "Llama a los 'muchachos peronistas' a triunfar unidos, combatiendo al capital, y aclama a Perón como 'el primer trabajador' y 'gran conductor'."
+    },
+    {
+      "title": "Bonaerense ruta 76",
+      "artist": "Ricardo Iorio",
+      "motivo": "Reivindica la identidad y la lucha del pueblo bonaerense, con un fuerte contenido social y político."
+    },
+    {
+      "title": "Un tal Brigitte Bardot",
+      "artist": "Patricio Rey y sus Redonditos de Ricota",
+      "motivo": "Sátira de la sociedad de consumo y la frivolidad, con un trasfondo de crítica política."
+    }
+  ]
+}

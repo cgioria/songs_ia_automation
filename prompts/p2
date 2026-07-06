@@ -1,0 +1,19 @@
+Armame una lista de hasta 40 canciones de música electrónica alemana y europea de los años
+70 (krautrock, kosmische musik, electrónica pionera) de artistas como Kraftwerk, Tangerine
+Dream, Can, Neu!, Cluster, Harmonia, Popol Vuh, Jean-Michel Jarre, Klaus Schulze. Reglas
+estrictas: (1) el tema debe haber sido publicado originalmente entre 1970 y 1979 — si no
+podés confirmar el año, NO lo incluyas; (2) priorizá temas instrumentales o con voz
+mínima/robótica, nada de baladas cantadas tradicionales; (3) no repitas artista más de 3
+veces; (4) excluí versiones en vivo, remixes o remasterizaciones posteriores, priorizá el
+tema original de estudio; (5) en `motivo`, indicá el año de lanzamiento y qué elemento
+sonoro lo hace representativo (secuenciador, sintetizador modular, caja de ritmos, drone,
+etc.), no solo el nombre del género; (6) repartí la lista entre las tres corrientes de la
+escena — pop electrónico con secuenciador (Kraftwerk, La Düsseldorf), Berlin school ambient
+de sintetizador extendido (Tangerine Dream, Klaus Schulze, Ash Ra Tempel) y krautrock de
+banda (Can, Neu!, Harmonia, Faust) — no la limites al estilo de un solo artista; (7) como el
+pedido es "alemana y europea", al menos un 20% de los temas deben ser de otros países
+europeos (Francia, Reino Unido, Bélgica, Italia, Países Bajos); (8) excluí crossover no
+electrónico: si el tema es principalmente acústico, orquestal o folk, no lo incluyas aunque
+sea de un artista de la lista — necesita un componente electrónico audible. Devolveme SOLO
+un array JSON con este formato exacto: `[{"title": "...", "artist": "...", "motivo": "..."}]`,
+sin texto adicional ni markdown.
