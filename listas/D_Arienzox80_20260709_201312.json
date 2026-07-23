@@ -1,0 +1,29 @@
+{
+  "nombre": "D'Arienzox80",
+  "url": "https://open.spotify.com/playlist/4NEsjLUsGtxPuvRNcbWkRw",
+  "fecha": "2026-07-09T20:13:12.176590",
+  "total_canciones": 81,
+  "encontradas": 77,
+  "no_encontradas": [
+    {
+      "title": "Si De Mí Te Has Olvidado",
+      "artist": "Rodolfo Biagi y su Orquesta Típica",
+      "motivo": "1942 - marcato y tempo vivaz con Jorge Ortiz en estribillo"
+    },
+    {
+      "title": "A La Luz Del Candil",
+      "artist": "Ricardo Tanturi y su Orquesta Típica Los Indios",
+      "motivo": "1937 - ritmo marcado con Carlos Ortega en estribillo"
+    },
+    {
+      "title": "Oigo Tu Voz",
+      "artist": "Ricardo Tanturi y su Orquesta Típica Los Indios",
+      "motivo": "1943 - compás firme y marcato con Enrique Campos en estribillo"
+    },
+    {
+      "title": "Cómo Se Pianta La Vida",
+      "artist": "Enrique Rodríguez y su Orquesta Típica",
+      "motivo": "1940 - marcato y fileo de violines con Armando Moreno"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+Armame una lista de hasta 40 canciones de tango danzable del Río de la Plata (Buenos
+Aires), de la época dorada de las orquestas típicas, con foco en el estilo rítmico y
+marcado de Juan D'Arienzo ("el Rey del Compás") y orquestas afines como Rodolfo Biagi,
+Ricardo Tanturi, Edgardo Donato, Enrique Rodríguez, Alfredo Gobbi y Florindo Sassone, Fulvio Salamanca, Canaro , Troilo .
+Reglas estrictas: (1) el tema debe haber sido grabado originalmente entre 1935 y 1955
+—el período de la "Guardia Nueva"/época de oro del tango danzable—, si no podés
+confirmar el año, NO lo incluyas; (2) tiene que ser tango de orquesta típica
+instrumental o con cantor ; excluí baladas lentas pensadas para escuchar, no
+para bailar; (3) priorizá el marcato rítmico marcado y el tempo ágil característico
+del estilo D'Arienzo/Biagi por sobre arreglos dramáticos o de lucimiento orquestal
+(nada de vanguardia ni tango de concierto); (4) excluí explícitamente a Astor
+Piazzolla y cualquier tango nuevo/experimental —no es repertorio de pista de baile
+tradicional—; (5) no repitas orquesta más de 6 veces; (6) excluí versiones en vivo,
+remixes x, priorizá la grabación de estudio original o remasterizaciones posteriores;
+(7) en `motivo`, indicá el año de grabación y el elemento rítmico concreto que lo
+hace bailable (marcato, fileo de violines, staccato de piano, tempo, cantor de
+estribillo, etc.), no solo "es tango"; (8) que Juan D'Arienzo tenga presencia central
+en la lista (al menos un tercio de los temas) pero sumá el resto de las orquestas
+nombradas para variedad de tandas. Devolveme SOLO un array JSON con este formato
+exacto: `[{"title": "...", "artist": "...", "motivo": "..."}]`, sin texto adicional ni
+markdown.

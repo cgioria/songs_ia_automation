@@ -456,5 +456,5 @@ Es un proyecto chico, pero buen ejemplo de cómo la IA generativa y la automatiz
 
 Repo / detalles técnicos: [link al repo]
 
-#IA #Python #Automatizacion #Spotify #SideProject
+#IA #GenerativeAI #PromptEngineering #Python #Spotify #Automatizacion #BuildInPublic
 ```
